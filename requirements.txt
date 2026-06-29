@@ -1,0 +1,10 @@
+# Core testing dependencies
+pytest==8.3.5
+playwright==1.49.1
+pytest-playwright==0.6.2
+
+# Timeout plugin (prevents tests from hanging indefinitely)
+pytest-timeout==2.3.1
+
+# HTML report generation (optional but useful)
+pytest-html==4.1.1
